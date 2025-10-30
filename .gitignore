@@ -1,0 +1,116 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# TensorFlow/Keras
+*.h5
+*.hdf5
+*.pb
+saved_model/
+checkpoint/
+*.ckpt
+*.ckpt.meta
+*.ckpt.index
+*.ckpt.data-*
+
+# Model files (optional - uncomment if you want to include models)
+# *.pkl
+# *.joblib
+# *.pth
+# *.pt
+
+# Logs
+logs/
+*.log
+*.out
+tensorboard/
+
+# Data files (large datasets)
+*.csv
+*.tsv
+*.json
+*.xml
+data/
+datasets/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Project specific
+*.png
+*.jpg
+*.jpeg
+*.gif
+!reports/*.png
+!reports/*.jpg
+
+# Exclude large files
+*.zip
+*.tar.gz
+*.rar
+
+# Coverage reports
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+*.cover
+
+# Unit test / pytest
+.pytest_cache/
+.tox/
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Keep these files
+!.gitkeep
+!README.md
+!requirements.txt
